@@ -1,5 +1,7 @@
 # Project 01 – Secure AWS VPC Architecture with Terraform
 
+> Personal hands-on portfolio project, built to practise AWS networking, Terraform and cloud security fundamentals.
+
 A two-tier AWS network (public web tier + private database tier) built in the AWS Console, then **brought under Terraform management by importing it** — no downtime, no duplicate resources — and **security-hardened through code**.
 
 ![Terraform](https://img.shields.io/badge/Terraform-1.14-7B42BC?logo=terraform) ![AWS Provider](https://img.shields.io/badge/AWS_provider-6.x-FF9900?logo=amazonaws) ![Region](https://img.shields.io/badge/region-ap--south--1-blue)
