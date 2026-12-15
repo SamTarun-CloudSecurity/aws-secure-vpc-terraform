@@ -1,0 +1,6 @@
+# Copy this file to terraform.tfvars and fill in your own values.
+# terraform.tfvars is git-ignored because it contains your public IP.
+
+vpc_name          = "project01-secure-VPC"
+http_allowed_cidr = "203.0.113.10/32" # your public IP /32
+ssh_allowed_cidr  = "203.0.113.10/32" # your public IP /32 - never 0.0.0.0/0

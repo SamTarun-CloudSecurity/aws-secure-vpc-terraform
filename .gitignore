@@ -1,0 +1,28 @@
+# Terraform working files and state (state can contain sensitive data)
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+tfplan
+
+# Overrides / local secrets
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.auto.tfvars
+secret*.tfvars
+
+# Keys and credentials - NEVER commit
+*.pem
+*.key
+.aws/
+credentials
+
+# Real variable values contain your personal public IP - keep them local.
+# A safe template is committed as terraform.tfvars.example
+terraform.tfvars
+
+# Keep: .terraform.lock.hcl (pins the exact provider version)
